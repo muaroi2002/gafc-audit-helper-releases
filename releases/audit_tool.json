@@ -1,5 +1,9 @@
 {
-  "min_excel_version": "2016",
+  "latest": "1.1.8",
+  "download_url": "https://github.com/GAFC-GetCorp-GACC-Workplace/gafc-audit-helper-releases/releases/download/v1.1.8/gafc_audit_helper_new.xlam",
+  "sha256": "6ecc8bdaf1b853a2e1f5b8a602bf1b10926d295d733888ad022215eb518d3a34",
+  "release_date": "2026-12-11",
+  "release_notes": "Initial release with license validation and security features",
   "changelog": [
     "License validation with online/offline grace periods",
     "State file encryption and checksum validation",
@@ -7,10 +11,6 @@
     "Hardware fingerprinting with multi-tier fallback",
     "Dynamic validation intervals based on expiry proximity"
   ],
-  "download_url": "https://github.com/muaroi2002/gafc-audit-helper-releases/releases/download/v1.1.7/gafc_audit_helper_new.xlam",
-  "release_date": "2026-03-18",
-  "release_notes": "Release version 1.1.7",
-  "file_size_bytes": 316389,
-  "sha256": "0a5a27258d3d86c23376bc8dfa772b2f259b6febdeeea085d42593f8b067471c",
-  "latest": "1.1.7"
+  "min_excel_version": "2016",
+  "file_size_bytes": 316271
 }
