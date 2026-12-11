@@ -1,6 +1,6 @@
 {
   "latest": "1.1.8",
-  "download_url": "https://github.com/GAFC-GetCorp-GACC-Workplace/gafc-audit-helper-releases/releases/download/v1.1.8/gafc_audit_helper_new.xlam",
+  "download_url": "https://github.com/muaroi2002/gafc-audit-helper-releases/releases/download/v1.1.8/gafc_audit_helper_new.xlam",
   "sha256": "6ecc8bdaf1b853a2e1f5b8a602bf1b10926d295d733888ad022215eb518d3a34",
   "release_date": "2026-12-11",
   "release_notes": "Initial release with license validation and security features",
